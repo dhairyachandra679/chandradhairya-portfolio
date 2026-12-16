@@ -8,7 +8,7 @@ Built with **React + Vite**, featuring a cyber-minimalist dark aesthetic, ambien
 
 ## 🚀 Live Demo & Development Server
 
-- **Local Development URL:** `http://localhost:3000`
+- Live Website: https://chandradhairya-portfolio.vercel.app/
 - **Build Output Directory:** `dist/`
 - **Deployment Target:** [Vercel](https://vercel.com)
 
